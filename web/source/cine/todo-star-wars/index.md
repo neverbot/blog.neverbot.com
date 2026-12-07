@@ -19,7 +19,7 @@ Algunas de las cosas de esta lista estarán marcadas como {% badge "orange" "Leg
 
 ## Timeline
 
-**Actualizado a Enero de 2026**.
+**Actualizado a Diciembre de 2026**.
 
 Este timeline es cronológico según los eventos dentro del propio mundo ficticio de Star Wars, no según la fecha de estreno de las películas o series en cines o canales de television.
 
@@ -92,6 +92,13 @@ Los episodios están localizados en distintas épocas, desde el final de la tril
 
 {% year "19 BBY" "Star Wars: The Bad Batch" "2021, Tv, Animación (3 temporadas, 47 capítulos)" %}
 ![img](./index/5Q6z9bjy8dHKA5T8kNmCd8hj6Gl.jpg){.left width=150px}*Serie de animación que sigue a un grupo de soldados clon con habilidades únicas conocidos como la Clone Force 99 "The Bad Batch", después de los eventos de "Star Wars: The Clone Wars", mientras tratan de encontrar su lugar en una galaxia en cambio tras el final de las Guerras Clon y la ascensión del Imperio Galáctico.*
+{% endyear %}
+
+{% year "18 BBY" "Star Wars: Maul – Shadow Lord" "2026, Tv, Animación (1 temporada, 10 capítulos)" %}
+![Star Wars: Maul – Shadow Lord](./index/maul-shadow-lord.jpg){.left width=150px}{% badge "gold" "[imdb](https://www.imdb.com/title/tt36594331/)" %} {% badge "#6CD591" "[tvdb](https://thetvdb.com/series/star-wars-maul-shadow-lord)" %} {% badge "#7bc4ff" "[tmdb](https://www.themoviedb.org/tv/289219-maul-shadow-lord)" %}
+
+*Un año después del final de las Guerras Clon, con el Imperio ya en el poder, Maul intenta reconstruir su sindicato criminal y busca un nuevo aprendiz en el planeta Janix.*
+
 {% endyear %}
 
 {% year "15 BBY" "Star Wars: Droids" "1985, Tv, Animación (1 temporada, 13 capítulos más 2 especiales)" %}
@@ -172,6 +179,13 @@ Me niego a admitir que las series de animacion de los años 80 no sean canónica
 ![img](./index/laCJxobHoPVaLQTKxc14Y2zV64J.jpg){.left width=150px}*Seguimos el viaje de Ahsoka tras su última aparición durante "The Book of Boba Fett", donde conoció a Grogu.*
 {% endyear %}
 
+{% year "12 ABY" "The Mandalorian & Grogu" "2026, Cine" %}
+![img](./index/mandalorian-and-grogu.jpg){.left width=150px}{% badge "#6CD591" "[tvdb](https://thetvdb.com/movies/the-mandalorian-and-grogu)" %} {% badge "#7bc4ff" "[tmdb](https://www.themoviedb.org/movie/1228710-the-mandalorian-and-grogu)" %}
+
+*Tras la tercera temporada de la serie, Din Djarin y Grogu trabajan para la Nueva República persiguiendo a los restos del Imperio. La película ocupa el lugar de lo que iba a ser una cuarta temporada.*
+
+{% endyear %}
+
 {% year "33 ABY" "Star Wars: Resistance (_temporada 1_)" "2018, Tv, Animación (1 temporada, 20 capítulos)" %}
 ![img](./index/xul6SG8rar3wkHPY8YusUtxcdlZ.jpg){.left width=150px}*Serie animada que se centra en la vida de Kazuda Xiono, un joven piloto de la Resistencia. Poco antes de los eventos de "The Force Awakens", Kazuda Xiono es reclutado por Leia Organa y Poe Dameron para trabajar como espía y descubrir información sobre la Primera Orden, una organización que amenaza a la galaxia.*
 {% endyear %}
@@ -228,9 +242,16 @@ En verano de 2024 volví a ver esta primera temporada y fui escribiendo mis impr
 
 {% endyear %}
 
-{% year " " "Star Wars: Visions (*temporada* 3)" "2025, Tv, Animación (1 temporada, 9 capítulos)" "last" %}
+{% year " " "Star Wars: Visions (*temporada* 3)" "2025, Tv, Animación (1 temporada, 9 capítulos)" %}
 
 ![68d1f17350df1](./index/68d1f17350df1.jpg){.left width=150px} {% badge "orange" "No canon" %} {% badge "gold" "[imdb](https://www.imdb.com/title/tt13622982/)" %} {% badge "#6CD591" "[tvdb](https://thetvdb.com/series/star-wars-visions)" %} {% badge "#7bc4ff" "[tmdb](https://www.themoviedb.org/tv/114478-star-wars-visions)" %}
+{% endyear %}
+
+{% year " " "Star Wars: Visions Presents - The Ninth Jedi" "2026, Tv, Animación (1 temporada, 8 capítulos)" "last" %}
+![Star Wars: Visions Presents - The Ninth Jedi](./index/the-ninth-jedi.jpg){.left width=150px}{% badge "orange" "No canon" %} {% badge "gold" "[imdb](https://www.imdb.com/title/tt43337681/)" %} {% badge "#6CD591" "[tvdb](https://thetvdb.com/series/star-wars-visions-presents-the-ninth-jedi)" %} {% badge "#7bc4ff" "[tmdb](https://www.themoviedb.org/tv/289324)" %}
+
+*Primera serie larga del sello Visions Presents, de Production I.G, que continúa los cortos "The Ninth Jedi" y "The Ninth Jedi: Child of Hope" de Visions. Muy lejos en el futuro, cuando los Jedi son poco más que una leyenda, Lah Kara deja su hogar junto a nuevos aliados para buscar Jedi capaces de enfrentarse a un señor de la guerra cada vez más poderoso.*
+
 {% endyear %}
 
 {% endtimeline %}
@@ -247,10 +268,17 @@ Esta sección es potencialmente inmensa, existen muchas más series y miniseries
 
 {% endyear %}
 
-{% year " " "Lego Star Wars: Rebuild the Galaxy" "2024, Tv, Animación (1 temporada, 4 capítulos)" "last" %}
+{% year " " "Lego Star Wars: Rebuild the Galaxy" "2024, Tv, Animación (1 temporada, 4 capítulos)" %}
 ![Lego Star Wars: Rebuild the Galaxy](./index/rebuild-the-galaxy.jpg){.left width=150px}{% badge "orange" "No canon" %} {% badge "gold" "[imdb](https://www.imdb.com/title/tt32306451/)" %} {% badge "#6CD591" "[tvdb](https://thetvdb.com/series/lego-star-wars-rebuild-the-galaxy)"%}
 
 *Miniserie animada de cuatro episodios en la que seguimos a Sig Greebling, un joven pastor de nerfs que, al activar accidentalmente una antigua reliquia Jedi capaz de reescribir la realidad, altera el universo de Star Wars, asignando roles inesperados a personajes conocidos. Acompañado por un Jedi olvidado, Sig emprende una aventura para restaurar el equilibrio en la galaxia.*
+
+{% endyear %}
+
+{% year " " "Lego Star Wars: The Mandalorian" "2026, Tv, Animación (especial, 50 minutos)" "last" %}
+![Lego Star Wars: The Mandalorian](./index/lego-star-wars-the-mandalorian.jpg){.left width=150px}{% badge "orange" "No canon" %} {% badge "gold" "[imdb](https://www.imdb.com/title/tt43679852/)" %} {% badge "#7bc4ff" "[tmdb](https://www.themoviedb.org/movie/1731694-lego-star-wars-the-mandalorian)" %}
+
+*Especial estrenado en Disney+ el mismo día que la película The Mandalorian & Grogu. Din Djarin y Grogu celebran un gran banquete en su honor junto a sus aliados, que cuentan en clave de humor sus aventuras de las tres temporadas de la serie mientras una amenaza pirata se cierne sobre ellos.*
 
 {% endyear %}
 
@@ -260,19 +288,11 @@ Esta sección es potencialmente inmensa, existen muchas más series y miniseries
 
 {% timeline %}
 
-{% year " " "The Mandalorian & Grogu" "2026, Cine" %}
-![img](./index/mandalorian-and-grogu.jpg){.left width=150px}{% badge "#6CD591" "[tvdb](https://thetvdb.com/movies/the-mandalorian-and-grogu)" %}
-{% endyear %}
-
-{% year "11 ABY" "Ahsoka (*temporada 2*)" "2026, Tv" %}
+{% year "11 ABY" "Ahsoka (*temporada 2*)" "2027, Tv" %}
 ![img](./index/laCJxobHoPVaLQTKxc14Y2zV64J.jpg){.left width=150px}{% badge "#6CD591" "[tvdb](https://thetvdb.com/series/ahsoka)" %}
 {% endyear %}
 
-{% year "?" "Star Wars: Maul – Shadow Lord" "2026, Tv" %}
-
-{% endyear %}
-
-{% year "?" "Star Wars: Visions Presents - The Ninth Jedi" "2026, Tv" %}
+{% year "?" "Star Wars: Maul – Shadow Lord (*temporada 2*)" "2027, Tv" %}
 
 {% endyear %}
 
