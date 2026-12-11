@@ -22,3 +22,4 @@ noindex: true
 - [![Saint Seiya](/sidebar/banner-saint-seiya.jpg)](/anime/saint-seiya/) [Saint Seiya](/anime/saint-seiya/)
 - [![Mortal Kombat](/sidebar/banner-mortal-kombat.jpg)](/cine/mortal-kombat/) [Mortal Kombat](/cine/mortal-kombat/)
 - [![Flash Gordon](/sidebar/banner-flash-gordon.jpg)](/cine/flash-gordon/) [Flash Gordon](/cine/flash-gordon/)
+- [![Los inmortales](/sidebar/banner-los-inmortales.jpg)](/cine/los-inmortales/) [Los inmortales](/cine/los-inmortales/)
