@@ -129,7 +129,7 @@ Un *crossover* escrito y dibujado por *Yun Kōga* que reúne a varios personajes
 
 {% year " " "Saint Mariya" "2025 - actualidad, *[Monthly Princess](https://www.akitashoten.co.jp/princess)*" "last" %} 
 
-![img](./index/saint-mariya.jpg){.left width=150px}{% badge "orange" "No Canon" %}
+![img](./index/saint-mariya.jpg){.left width=150px}{% badge "orange" "No canon" %}
 
 La última en llegar a este listado, y la primera de las colecciones en ser publicada en una revista *shōjo*. Cosas veredes. Escrita y dibujada por *Seira Shimotsuki*.
 
